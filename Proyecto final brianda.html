@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Estética BRIANDA</title>
+    <style>
+        /* Fuente estética */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap');
+
+body {
+    margin: 0;
+    padding: 0;
+    font-family: 'Poppins', sans-serif;
+    background: #f7f3f9;
+    color: #444;
+}
+
+/* Encabezado */
+header {
+    text-align: center;
+    padding: 60px 20px;
+    background: linear-gradient(135deg, #ffe0f0, #d7eaff);
+    border-bottom: 2px solid #f0d8ff;
+}
+
+header h1 {
+    margin: 0;
+    font-size: 3rem;
+    color: #5a5a5a;
+}
+
+header p {
+    margin-top: 10px;
+    font-size: 1.2rem;
+}
+
+/* Tarjetas */
+.card-container {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    padding: 40px;
+    flex-wrap: wrap;
+}
+
+.card {
+    background: white;
+    width: 300px;
+    border-radius: 20px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+    overflow: hidden;
+    text-align: center;
+    transition: transform .3s ease;
+}
+
+.card:hover {
+    transform: translateY(-10px);
+}
+
+.card img {
+    width: 100%;
+    height: auto;
+}
+
+.card h2 {
+    margin: 15px 0 5px;
+    font-size: 1.6rem;
+}
+
+.card p {
+    padding: 0 20px 20px;
+    font-size: 0.95rem;
+    color: #666;
+}
+
+/* Footer */
+footer {
+    text-align: center;
+    padding: 20px;
+    background: #ffeef8;
+    margin-top: 30px;
+    font-size: 0.9rem;
+}
+    </style>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <header>
+        <h1>Estética BRIANDA</h1>
+        <p>la belleza comienza cuando decides ser tu misma</p>
+    </header>
+
+    <section class="card-container">
+        <div class="card">
+            <img src="Co.jpeg" alt="Imagen 1">
+            <h2>corte de cabello y peinados</h2>
+            <p>cortecde toda forma y peinados a elejir</p>
+        </div>
+
+        <div class="card">
+            <img src="Maqui.jpeg" alt="Imagen 2">
+            <h2>maquillaje</h2>
+            <p>maquillaje para toda ocasion</p>
+        </div>
+
+        <div class="card">
+            <img src="Pa.jpeg" alt="Imagen 3">
+            <h2>maniquiur y periquiur</h2>
+            <p>cualquier diseño</p>
+        </div>
+    </section>
+
+    <footer>
+        <p>la belleza al instante</p>
+    </footer>
+
+</body>
+</html>
